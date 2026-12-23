@@ -7,7 +7,10 @@ name = "neural_pde_solver"
 version = "0.1.0"
 description = "Physics-Informed Neural Networks for Navier-Stokes equations"
 requires-python = ">=3.11"
-dependencies = ["torch", "numpy", "scipy"]
+dependencies = ["torch", "numpy", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["."] 
