@@ -72,6 +72,3 @@ Experiments are configured using JSON files located in `configs/experiments/`. T
 - PDE parameters
 - Sampling settings
 
-## License
-
-[Specify License Here]
