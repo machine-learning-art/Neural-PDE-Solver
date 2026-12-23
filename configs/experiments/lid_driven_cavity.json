@@ -1,0 +1,21 @@
+{
+  "_base": "../default.json",
+  "problem": "lid_driven",
+  "physics": {
+    "nu": 0.01,
+    "rho": 1.0,
+    "lid_velocity": 1.0
+  },
+  "model": {
+    "type": "modified",
+    "hidden_dim": 128,
+    "n_layers": 4,
+    "activation": "tanh"
+  },
+  "sampling": {
+    "type": "rad",
+    "n_collocation": 10000,
+    "n_candidate": 40000,
+    "resample_every": 500
+  }
+}

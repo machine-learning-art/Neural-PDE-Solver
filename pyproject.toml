@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "neural_pde_solver"
+version = "0.1.0"
+description = "Physics-Informed Neural Networks for Navier-Stokes equations"
+requires-python = ">=3.11"
+dependencies = ["torch", "numpy", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["."] 
+include = ["src*"]

@@ -1,0 +1,24 @@
+{
+  "_base": "../default.json",
+  "problem": "poiseuille",
+  "domain": {
+    "x": [0.0, 2.0],
+    "y": [-1.0, 1.0]
+  },
+  "physics": {
+    "nu": 0.1,
+    "rho": 1.0,
+    "dp_dx": -2.0
+  },
+  "model": {
+    "type": "mlp",
+    "hidden_dim": 64,
+    "n_layers": 4,
+    "activation": "tanh"
+  },
+  "sampling": {
+    "type": "lhs",
+    "n_collocation": 5000,
+    "n_boundary": 800
+  }
+}

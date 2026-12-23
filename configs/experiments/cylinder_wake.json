@@ -1,0 +1,17 @@
+{
+  "_base": "../default.json",
+  "description": "2D cylinder wake flow at Re=100",
+  "physics": {
+    "nu": 0.001,
+    "rho": 1.0,
+    "dim": 2,
+    "domain": {"x": [0.0, 2.2], "y": [0.0, 0.41], "t": [0.0, 8.0]},
+    "reynolds": 100
+  },
+  "training": {
+    "adam_lr": 5e-4,
+    "adam_iterations": 100000,
+    "lbfgs_iterations": 2000,
+    "loss_weights": {"pde": 1.0, "bc": 100.0, "ic": 100.0, "data": 0.0}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_base": "../default.json",
+  "problem": "taylor_green",
+  "domain": {
+    "x": [0.0, 6.283185307179586],
+    "y": [0.0, 6.283185307179586],
+    "t": [0.0, 1.0]
+  },
+  "physics": {
+    "nu": 0.01,
+    "rho": 1.0
+  },
+  "model": {
+    "type": "fourier",
+    "hidden_dim": 128,
+    "n_layers": 5,
+    "activation": "tanh",
+    "fourier_features": 64,
+    "fourier_sigma": 1.0
+  },
+  "sampling": {
+    "type": "rar",
+    "n_initial": 8000,
+    "n_add": 1000,
+    "n_candidate": 40000,
+    "resample_every": 500
+  }
+}

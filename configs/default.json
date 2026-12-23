@@ -1,0 +1,45 @@
+{
+  "problem": "lid_driven",
+  "domain": {
+    "x": [0.0, 1.0],
+    "y": [0.0, 1.0]
+  },
+  "physics": {
+    "nu": 0.01,
+    "rho": 1.0,
+    "lid_velocity": 1.0
+  },
+  "model": {
+    "type": "fourier",
+    "hidden_dim": 128,
+    "n_layers": 4,
+    "activation": "tanh",
+    "fourier_features": 64,
+    "fourier_sigma": 2.0
+  },
+  "sampling": {
+    "type": "uniform",
+    "n_collocation": 10000,
+    "n_boundary": 1000
+  },
+  "training": {
+    "device": "auto",
+    "adam_steps": 10000,
+    "learning_rate": 1e-3,
+    "min_lr": 1e-5,
+    "warmup_steps": 1000,
+    "lbfgs_steps": 500,
+    "lbfgs_lr": 1.0,
+    "lbfgs_max_iter": 20,
+    "log_every": 100,
+    "checkpoint_every": 2000,
+    "weights": {
+      "pde": 1.0,
+      "bc": 100.0,
+      "ic": 100.0,
+      "data": 1.0
+    },
+    "adaptive_loss": false,
+    "gradnorm_alpha": 0.16
+  }
+}
