@@ -22,9 +22,13 @@ This project implements a neural PDE solver that uses deep learning models to ap
    python -m venv .venv
    source .venv/bin/activate
    ```
-3. Install dependencies:
+3. Install the package in editable mode:
    ```bash
-   pip install -r requirements.txt
+   pip install -e .
+   ```
+4. (Optional) Install development dependencies:
+   ```bash
+   pip install -e ".[dev]"
    ```
 
 ## Project Structure
